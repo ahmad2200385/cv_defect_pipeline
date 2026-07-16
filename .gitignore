@@ -1,0 +1,1 @@
+cv_project_env/\ndata/*.zip\n__pycache__/\n*.pt\n*.onnx
