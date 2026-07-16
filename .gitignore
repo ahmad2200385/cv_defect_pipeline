@@ -1,1 +1,31 @@
-cv_project_env/\ndata/*.zip\n__pycache__/\n*.pt\n*.onnx
+# Virtual Environment
+cv_project_env/
+venv/
+.venv/
+env/
+
+# Datasets and large data files (excludes huge datasets from git)
+data/
+
+# Model checkpoints / weights
+models/
+*.pt
+*.pth
+*.onnx
+*.weights
+*.h5
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Log files
+logs/
+*.log
